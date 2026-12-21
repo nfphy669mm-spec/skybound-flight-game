@@ -1,8 +1,9 @@
 {
-  "title": "Skybound",
+  "format": "makefun-run/1",
+  "title": "SKYBOUND POST",
   "bounty": "best-flight-game-20261220-1200",
-  "entry": "index.html",
-  "description": "Single-file HTML5 canvas flight game: dodge rocks, storm clouds and hot-air balloons, collect stars, 3 lives, shield/heal power-ups, increasing difficulty, keyboard/mouse/touch controls, WebAudio sound effects. No external dependencies.",
-  "run": "Open index.html in any modern browser, or serve the folder with: npx serve .",
+  "entry": "main.ts",
+  "description": "Island air-mail flight simulator: 6 sorties, 5 islands, 53 objectives (rings, cargo drops, photo beacons, storm and night runs, judged runway landing), hangar upgrades and achievements. Chase view, terrain, HUD with altitude/speed/heading. No external dependencies.",
+  "run": "node main.ts (writes game/, screenshots/ and dossier.json to /output or $MAKEFUN_OUTPUT_DIR); play by opening game/index.html in a desktop browser or serving the folder statically.",
   "license": "MIT"
 }
